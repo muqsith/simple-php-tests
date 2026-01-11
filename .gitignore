@@ -1,0 +1,15 @@
+# Docker volumes
+mysql-data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env.local
+
+tmp/
